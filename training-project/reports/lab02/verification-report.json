@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "lab_id": "lab02",
+  "status": "passed",
+  "generated_at": "2026-11-28T13:22:24.267907+00:00",
+  "course_commit": "a47771ace49bccf4d40d2ea40b817a35703c68b1",
+  "live_runs": [
+    "live-primary-01",
+    "live-primary-02"
+  ],
+  "comparison_kind": "fallback-portability",
+  "selected_candidate": {
+    "proposal_id": "lab02-structured-output-live-retry-03",
+    "proposal_sha256": "11cc33e2ebf008c25db54db89a41faa81901ce9461d92c0ad89eaf9b54a70928",
+    "validation_id": "lab02-structured-output-live-retry-03-validation",
+    "origin": "model-normalized"
+  },
+  "artifacts": {
+    "vault/sources/module-02-foundation-models-and-ai-application-architecture.md": "4db6da12fbf5d425dffca4a0abb06aac0d17885a07ebed0133f75c11d2a57496",
+    "report/live-comparison.json": "e5086cd840add6bf605fb342b042db7061cd02be3eaffde92b2fdea73e5c7dc5",
+    "report/REPORT.md": "e1083301b2f51b4cc5ac46c7cd7ea11bfb36bff7dcfe948fc3bd059d19cea67b",
+    "report/runs/live-primary-01/model-request.json": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+    "report/runs/live-primary-01/raw-response.txt": "ae516093004c137f5b385432245a95a116ef4096982e3ef1686ae6f391cd5b68",
+    "report/runs/live-primary-01/run-metadata.json": "68b0f28c9a1cebeb163e045f3299f1fc643008084fdc147b6ac4bf0aebd0c888",
+    "report/runs/live-primary-01/validation-result.json": "7567643dd1e177d7375961f6858b8e5cdbbc7008dedee4ad8df83e3a1b7daf40",
+    "report/runs/live-primary-02/model-request.json": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+    "report/runs/live-primary-02/raw-response.txt": "497bcda979109a6a7195dc2f49af12c5fa707f99e0d7720ce709269139dd80c6",
+    "report/runs/live-primary-02/run-metadata.json": "f31dc68126ea1e92e8e6932bf8f6ffa8dd5dc8c20a8da85db07cd69e06475d84",
+    "report/runs/live-primary-02/validation-result.json": "a36396aa41794f172f7d5d65fe899fa08e2dcd0fec06b0fdf38d2db9d705ad8f",
+    "report/runs/live-retry-03/model-request.json": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+    "report/runs/live-retry-03/raw-response.txt": "4ce3cd4d2a1a47cb5545dd10d669452fe94c476c03836c6da2f0587d5cec9866",
+    "report/runs/live-retry-03/run-metadata.json": "3d8d1f552f2c90d83b83b4f5d9ef9f15725a4e8d5973613860ede7c513b0028a",
+    "report/runs/live-retry-03/validation-result.json": "428f60253e46b21e86621b4ba1bb889936cf7258bd933f9020a04d644e9b28d8",
+    "report/screenshots/01-offline-gates.png": "87b6c4e823c20c1e5e17f815d9840fee447d1bd34d82da1213d5203460af38bf",
+    "report/screenshots/02-refusal-unchanged.png": "3b4162f066c780e454cd5bd76cc5d96e1d6979b8edd51fb4967774f316142270",
+    "report/screenshots/03-live-comparison.png": "ced70ada5ec5aab7267bc43a74ecc4e8a7df7fc85d24f4be34a5cc0d94ae7b31",
+    "report/screenshots/04-review-decision.png": "e95e4e71631cae37fff0bfedf37ee07bcc3cb2cb9d14982af3fb5a19daf6cc63",
+    "report/screenshots/05-controlled-apply.png": "b97e8edbb5e48da322d1c55aa9b14fcc78c72933038fe7f07b815570d159b980",
+    "report/screenshots/06-final-result.png": "36b75f936260f7422f53b8954541506718092ed9470472bbf3af9252076de98d",
+    "report/semantic-review.yaml": "906f9e36243ab6a68dcf7586ec3a7a47a0311469ab8845d5a7c7f85d5fdf86f9",
+    "vault/sources/module-01-ai-engineering-foundations.md.md": "7f5b63b6c978897681bbc7ec616988b0d843399076d2fffdf3e3e507e69b03ec",
+    "vault/proposals/lab02-structured-output-live-primary-01.md": "966c0b1353687adcfb64d52e22dcbaa62e46395ea80b09a083540b8832f8128a",
+    "vault/proposals/lab02-structured-output-live-primary-02.md": "55f423e00a28c5a2f8bcb88338e1a41976290f8aa71d82c4defc5b6fc60962a8",
+    "vault/proposals/lab02-structured-output-live-retry-03.md": "11cc33e2ebf008c25db54db89a41faa81901ce9461d92c0ad89eaf9b54a70928",
+    "vault/decisions/lab02-structured-output-live-retry-03-decision.md": "69445c42312fcdaf90e98b5ac92d3ad460811e2a9f74833ff68b4f30d902d581",
+    "vault/operations/lab02-structured-output-live-retry-03-apply.md": "0f99a304e733049a39e817f88f6d6c13068743865ebd2e909abcd0a5c52fcc26",
+    "vault/concepts/structured-output.md": "0ade7d3844cc9c8c6158b795146b9635cb5b39233a363c5af65b082028d420ec"
+  },
+  "checks": [
+    {
+      "check_id": "source",
+      "status": "passed",
+      "message": "registered source and exact fragment digest match"
+    },
+    {
+      "check_id": "course-commit",
+      "status": "passed",
+      "message": "registered course commit is an ancestor of git HEAD and upstream-owned paths are unchanged"
+    },
+    {
+      "check_id": "approved-fixtures",
+      "status": "passed",
+      "message": "three approved fixtures verified"
+    },
+    {
+      "check_id": "live-comparison",
+      "status": "passed",
+      "message": "two live runs verified as fallback-portability"
+    },
+    {
+      "check_id": "selected-candidate",
+      "status": "passed",
+      "message": "selected candidate is valid, acceptable, and descends from a live run"
+    },
+    {
+      "check_id": "accepted-state",
+      "status": "passed",
+      "message": "approval, concept, and operation digest chain matches"
+    },
+    {
+      "check_id": "provider-isolation",
+      "status": "passed",
+      "message": "canonical records are free of provider, model, and harness fields"
+    },
+    {
+      "check_id": "submission-files",
+      "status": "passed",
+      "message": "REPORT.md uses relative Markdown image links for all six required PNG screenshots"
+    },
+    {
+      "check_id": "artifact-map",
+      "status": "passed",
+      "message": "29 artifacts mapped by path and digest"
+    },
+    {
+      "check_id": "vault-read-only",
+      "status": "passed",
+      "message": "vault bytes remained unchanged"
+    }
+  ],
+  "summary": {
+    "passed": 10,
+    "failed": 0
+  }
+}

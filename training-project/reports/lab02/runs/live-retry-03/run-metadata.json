@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "run_id": "live-retry-03",
+  "evidence_kind": "live",
+  "adapter": "openai-compatible",
+  "model_id": "particle-ai/particle-1:free",
+  "request_id": "lab02-structured-output-v1",
+  "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+  "raw_response_sha256": "4ce3cd4d2a1a47cb5545dd10d669452fe94c476c03836c6da2f0587d5cec9866",
+  "recorded_at": "2026-11-28T12:25:04.432820+00:00",
+  "recorded_by": "534teh",
+  "attribution_limit": "Declared run metadata is not cryptographic proof of external inference."
+}

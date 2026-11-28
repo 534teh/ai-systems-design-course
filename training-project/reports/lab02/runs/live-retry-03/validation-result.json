@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "validation_id": "lab02-structured-output-live-retry-03-validation",
+  "proposal_id": "lab02-structured-output-live-retry-03",
+  "proposal_sha256": "11cc33e2ebf008c25db54db89a41faa81901ce9461d92c0ad89eaf9b54a70928",
+  "validator_version": "1.0",
+  "syntactic_gate": {
+    "status": "passed",
+    "errors": []
+  },
+  "invariant_gate": {
+    "status": "passed",
+    "errors": []
+  },
+  "errors": [],
+  "valid": true,
+  "checked_at": "2026-11-28T12:25:52.522907+00:00"
+}

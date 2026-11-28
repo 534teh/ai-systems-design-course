@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "comparison_id": "lab02-live-comparison",
+  "comparison_kind": "fallback-portability",
+  "run_ids": [
+    "live-primary-01",
+    "live-primary-02"
+  ],
+  "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+  "runs": [
+    {
+      "run_id": "live-primary-01",
+      "adapter": "openai-compatible",
+      "model_id": "baidu/ernie-5.5-flash-preview:free",
+      "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+      "raw_response_sha256": "ae516093004c137f5b385432245a95a116ef4096982e3ef1686ae6f391cd5b68",
+      "proposal_id": "lab02-structured-output-live-primary-01",
+      "proposal_sha256": "966c0b1353687adcfb64d52e22dcbaa62e46395ea80b09a083540b8832f8128a"
+    },
+    {
+      "run_id": "live-primary-02",
+      "adapter": "openai-compatible",
+      "model_id": "particle-ai/particle-1:free",
+      "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+      "raw_response_sha256": "497bcda979109a6a7195dc2f49af12c5fa707f99e0d7720ce709269139dd80c6",
+      "proposal_id": "lab02-structured-output-live-primary-02",
+      "proposal_sha256": "55f423e00a28c5a2f8bcb88338e1a41976290f8aa71d82c4defc5b6fc60962a8"
+    }
+  ],
+  "structural_differences": {
+    "raw_bytes_differ": true,
+    "top_level_keys_differ": false,
+    "definition_differs": true,
+    "key_points_differs": true,
+    "source_support_quotes_differ": true
+  },
+  "generated_at": "2026-11-28T11:56:23.462432+00:00"
+}

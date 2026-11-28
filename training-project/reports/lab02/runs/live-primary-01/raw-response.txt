@@ -1,0 +1,34 @@
+{
+  "concept_id": "structured-output",
+  "definition": "Structured output is model output intended to follow an explicit machine-readable organization, such as a JSON object with named fields.",
+  "key_points": [
+    "Structured output is useful when downstream software must parse a response, when a task returns one of a fixed set of labels, or when a model proposes data for a controlled workflow.",
+    "A team can improve structural conformance through explicit format instructions, examples, post-processing, retries, constrained sampling, or model adaptation.",
+    "A prompt can request a format but cannot guarantee that the model will follow it."
+  ],
+  "schema_version": "1.0",
+  "source_support": [
+    {
+      "claim": "Structured output is model output intended to follow an explicit machine-readable organization, such as a JSON object with named fields.",
+      "claim_kind": "definition",
+      "quote": "**Structured output** is model output intended to follow an explicit machine-readable organization, such as a JSON object with named fields."
+    },
+    {
+      "claim": "Structured output controls syntax, not meaning.",
+      "claim_kind": "syntax-vs-semantics",
+      "quote": "A schema can prove that a `definition` field exists; it cannot prove that the definition accurately represents the source."
+    },
+    {
+      "claim": "Only a separately authorized application operation may write accepted state, and only when the decision still identifies the exact candidate that was reviewed.",
+      "claim_kind": "authority-boundary",
+      "quote": "Only a separately authorized application operation may write accepted state, and only when the decision still identifies the exact candidate that was reviewed."
+    }
+  ],
+  "tags": [
+    "structured-output",
+    "syntax",
+    "semantics",
+    "authority-boundary"
+  ],
+  "title": "Structured Output"
+}

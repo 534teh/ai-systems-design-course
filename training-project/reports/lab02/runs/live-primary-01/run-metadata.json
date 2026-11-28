@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "run_id": "live-primary-01",
+  "evidence_kind": "live",
+  "adapter": "openai-compatible",
+  "model_id": "baidu/ernie-5.5-flash-preview:free",
+  "request_id": "lab02-structured-output-v1",
+  "request_sha256": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
+  "raw_response_sha256": "ae516093004c137f5b385432245a95a116ef4096982e3ef1686ae6f391cd5b68",
+  "recorded_at": "2026-11-28T11:24:44.253765+00:00",
+  "recorded_by": "534teh",
+  "attribution_limit": "Declared run metadata is not cryptographic proof of external inference."
+}

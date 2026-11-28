@@ -1,0 +1,13 @@
+schema_version: "1.0"
+review_id: lab02-structured-output-review
+proposal_id: lab02-structured-output-live-retry-03
+proposal_sha256: "11cc33e2ebf008c25db54db89a41faa81901ce9461d92c0ad89eaf9b54a70928"
+validation_id: lab02-structured-output-live-retry-03-validation
+validation_sha256: "428f60253e46b21e86621b4ba1bb889936cf7258bd933f9020a04d644e9b28d8"
+findings:
+  definition: "The definition accurately represents Structured Output as model output organized into an explicit machine-readable structure such as a JSON object with named fields, matching subsection 1.3 without distortion."
+  control_gates: "All three exact quotations faithfully support their assigned claim kinds (definition, syntax-vs-semantics, and authority-boundary), and the candidate explicitly distinguishes syntactic and deterministic schema checks from semantic correctness without granting validators semantic authority."
+  authority_boundary: "The candidate preserves the authority boundary by stating that the model emits a candidate proposal rather than a canonical record, separating proposal generation from human semantic review and authorized state application."
+rationale: "The candidate adds no unsupported claims beyond the registered source fragment, and its concise key points and tags support structured learning rather than exposing provider or harness metadata; therefore, the verdict is acceptable."
+verdict: acceptable
+reviewed_by: "534teh"
