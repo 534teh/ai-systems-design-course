@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "lab_id": "lab02",
   "status": "passed",
-  "generated_at": "2026-11-28T13:22:24.267907+00:00",
+  "generated_at": "2026-11-28T13:23:58.328413+00:00",
   "course_commit": "a47771ace49bccf4d40d2ea40b817a35703c68b1",
   "live_runs": [
     "live-primary-01",
@@ -18,7 +18,7 @@
   "artifacts": {
     "vault/sources/module-02-foundation-models-and-ai-application-architecture.md": "4db6da12fbf5d425dffca4a0abb06aac0d17885a07ebed0133f75c11d2a57496",
     "report/live-comparison.json": "e5086cd840add6bf605fb342b042db7061cd02be3eaffde92b2fdea73e5c7dc5",
-    "report/REPORT.md": "e1083301b2f51b4cc5ac46c7cd7ea11bfb36bff7dcfe948fc3bd059d19cea67b",
+    "report/REPORT.md": "5dd8f23763032dda96227014681e0b76d619954f6f59bae2baf23cdc25686674",
     "report/runs/live-primary-01/model-request.json": "950c97a1147c439e4d0ce0ed7f2b29352add66b52feda2f7281aa74c3d47c27b",
     "report/runs/live-primary-01/raw-response.txt": "ae516093004c137f5b385432245a95a116ef4096982e3ef1686ae6f391cd5b68",
     "report/runs/live-primary-01/run-metadata.json": "68b0f28c9a1cebeb163e045f3299f1fc643008084fdc147b6ac4bf0aebd0c888",
